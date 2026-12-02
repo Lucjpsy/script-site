@@ -1,6 +1,6 @@
 {
-  "latest_version": "4.14",
-  "download_url": "https://tyjpve-1369685034.cos.ap-guangzhou.myqcloud.com/4.14.exe",
-  "update_log": "优化了重启操作，卡匹配进度条的时间改为自定义，优化了物理套熔岩之地打血天使的操作、被炙炎爆死后复活不捡宝箱的问题",
+  "latest_version": "4.15",
+  "download_url": "https://tyjpve-1369685034.cos.ap-guangzhou.myqcloud.com/4.15.exe",
+  "update_log": "优化了重启操作，卡匹配进度条的时间改为自定义，优化了物理套熔岩之地打血天使的操作、被炙炎爆死后复活不捡宝箱的问题，增加了装备和宝石操作页自定义选项",
   "force_update": false
 }
